@@ -1,33 +1,33 @@
-﻿@Code
-    ViewData("Title") = "Home Page"
+@Code
+    ViewData("Title") = "Muebles Online"
 End Code
 
 <main>
-    <section class="row" aria-labelledby="aspnetTitle">
-        <h1 id="title">ASP.NET</h1>
-        <p class="lead">ASP.NET is a free web framework for building great Web sites and Web applications using HTML, CSS and JavaScript.</p>
-        <p><a href="https://asp.net" class="btn btn-primary btn-md">Learn more &raquo;</a></p>
+    <section class="hero-panel">
+        <h1>Muebles de los Alpes</h1>
+        <p class="lead mb-3">Portal web de ventas con catálogo, carrito, pago simulado y reportes administrativos.</p>
+        <a class="btn btn-light me-2" href="@Url.Action("Index", "Catalog")">Ver catálogo</a>
+        <a class="btn btn-outline-light" href="@Url.Action("Login", "Account")">Ingresar</a>
     </section>
 
-    <div class="row">
-        <section class="col-md-4" aria-labelledby="gettingStartedTitle">
-            <h2 id="gettingStartedTitle">Getting started</h2>
-            <p>
-                ASP.NET MVC gives you a powerful, patterns-based way to build dynamic websites that
-                enables a clean separation of concerns and gives you full control over markup
-                for enjoyable, agile development.
-            </p>
-            <p><a class="btn btn-outline-dark" href="https://go.microsoft.com/fwlink/?LinkId=301865">Learn more &raquo;</a></p>
+    <div class="row g-3">
+        <section class="col-md-4">
+            <div class="feature-card">
+                <h3>Clientes</h3>
+                <p>Registro, consulta, actualización y eliminación con reglas de negocio y validaciones.</p>
+            </div>
         </section>
-        <section class="col-md-4" aria-labelledby="librariesTitle">
-            <h2 id="librariesTitle">Get more libraries</h2>
-            <p>NuGet is a free Visual Studio extension that makes it easy to add, remove, and update libraries and tools in Visual Studio projects.</p>
-            <p><a class="btn btn-outline-dark" href="https://go.microsoft.com/fwlink/?LinkId=301866">Learn more &raquo;</a></p>
+        <section class="col-md-4">
+            <div class="feature-card">
+                <h3>Productos</h3>
+                <p>Gestión de catálogo, referencias únicas, precios y existencias desde Oracle.</p>
+            </div>
         </section>
-        <section class="col-md-4" aria-labelledby="hostingTitle">
-            <h2 id="hostingTitle">Web Hosting</h2>
-            <p>You can easily find a web hosting company that offers the right mix of features and price for your applications.</p>
-            <p><a class="btn btn-outline-dark" href="https://go.microsoft.com/fwlink/?LinkId=301867">Learn more &raquo;</a></p>
+        <section class="col-md-4">
+            <div class="feature-card">
+                <h3>Compras</h3>
+                <p>Flujo de carrito y checkout con orden, factura, descuento de inventario y correo de confirmación.</p>
+            </div>
         </section>
     </div>
 </main>
