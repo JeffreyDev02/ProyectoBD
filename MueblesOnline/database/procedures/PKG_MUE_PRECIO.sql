@@ -1,3 +1,47 @@
+CREATE OR REPLACE PACKAGE PKG_MUE_PRECIO AS
+  PROCEDURE PR_PRECIO_INSERTAR (
+    P_PRO_PRODUCTO   IN NUMBER,
+    P_PRE_VALOR      IN NUMBER,
+    P_PRE_FECHA_INI  IN DATE,
+    P_PRE_FECHA_FIN  IN DATE,
+    P_PRE_ACTIVO     IN NUMBER,
+    O_PRE_PRECIO     OUT NUMBER,
+    O_COD_RET        OUT NUMBER,
+    O_MSG            OUT VARCHAR2
+  );
+
+  PROCEDURE PR_PRECIO_ACTUALIZAR (
+    P_PRE_PRECIO     IN NUMBER,
+    P_PRE_VALOR      IN NUMBER,
+    P_PRE_FECHA_INI  IN DATE,
+    P_PRE_FECHA_FIN  IN DATE,
+    P_PRE_ACTIVO     IN NUMBER,
+    O_COD_RET        OUT NUMBER,
+    O_MSG            OUT VARCHAR2
+  );
+
+  PROCEDURE PR_PRECIO_ELIMINAR (
+    P_PRE_PRECIO IN NUMBER,
+    O_COD_RET    OUT NUMBER,
+    O_MSG        OUT VARCHAR2
+  );
+
+  PROCEDURE PR_PRECIO_OBTENER (
+    P_PRE_PRECIO IN NUMBER,
+    O_CURSOR     OUT SYS_REFCURSOR,
+    O_COD_RET    OUT NUMBER,
+    O_MSG        OUT VARCHAR2
+  );
+
+  PROCEDURE PR_PRECIO_LISTAR (
+    P_PRO_PRODUCTO IN NUMBER DEFAULT NULL,
+    O_CURSOR       OUT SYS_REFCURSOR,
+    O_COD_RET      OUT NUMBER,
+    O_MSG          OUT VARCHAR2
+  );
+END PKG_MUE_PRECIO;
+/
+
 CREATE OR REPLACE PACKAGE BODY PKG_MUE_PRECIO AS
 
   C_OK    CONSTANT NUMBER := 0;
@@ -51,19 +95,22 @@ CREATE OR REPLACE PACKAGE BODY PKG_MUE_PRECIO AS
       RETURN;
     END IF;
 
-    SELECT COUNT(*)
-      INTO V_EXISTE
-      FROM MUE_PRECIO
-     WHERE PRO_Producto = P_PRO_PRODUCTO
-       AND (
-             P_PRE_FECHA_INI <= NVL(PRE_Fecha_Fin, DATE '2999-12-31')
-         AND NVL(P_PRE_FECHA_FIN, DATE '2999-12-31') >= PRE_Fecha_Ini
-       );
+    IF P_PRE_ACTIVO = 1 THEN
+      SELECT COUNT(*)
+        INTO V_EXISTE
+        FROM MUE_PRECIO
+       WHERE PRO_Producto = P_PRO_PRODUCTO
+         AND PRE_Activo = 1
+         AND (
+               P_PRE_FECHA_INI <= NVL(PRE_Fecha_Fin, DATE '2999-12-31')
+           AND NVL(P_PRE_FECHA_FIN, DATE '2999-12-31') >= PRE_Fecha_Ini
+         );
 
-    IF V_EXISTE > 0 THEN
-      O_COD_RET := C_ERR;
-      O_MSG := 'Ya existe un precio con fechas que se traslapan.';
-      RETURN;
+      IF V_EXISTE > 0 THEN
+        O_COD_RET := C_ERR;
+        O_MSG := 'Ya existe un precio activo con fechas que se traslapan.';
+        RETURN;
+      END IF;
     END IF;
 
     INSERT INTO MUE_PRECIO (
@@ -133,20 +180,23 @@ CREATE OR REPLACE PACKAGE BODY PKG_MUE_PRECIO AS
       FROM MUE_PRECIO
      WHERE PRE_Precio = P_PRE_PRECIO;
 
-    SELECT COUNT(*)
-      INTO V_EXISTE
-      FROM MUE_PRECIO
-     WHERE PRO_Producto = V_PRO
-       AND PRE_Precio  <> P_PRE_PRECIO
-       AND (
-             P_PRE_FECHA_INI <= NVL(PRE_Fecha_Fin, DATE '2999-12-31')
-         AND NVL(P_PRE_FECHA_FIN, DATE '2999-12-31') >= PRE_Fecha_Ini
-       );
+    IF P_PRE_ACTIVO = 1 THEN
+      SELECT COUNT(*)
+        INTO V_EXISTE
+        FROM MUE_PRECIO
+       WHERE PRO_Producto = V_PRO
+         AND PRE_Precio  <> P_PRE_PRECIO
+         AND PRE_Activo = 1
+         AND (
+               P_PRE_FECHA_INI <= NVL(PRE_Fecha_Fin, DATE '2999-12-31')
+           AND NVL(P_PRE_FECHA_FIN, DATE '2999-12-31') >= PRE_Fecha_Ini
+         );
 
-    IF V_EXISTE > 0 THEN
-      O_COD_RET := C_ERR;
-      O_MSG := 'Las fechas se traslapan con otro precio.';
-      RETURN;
+      IF V_EXISTE > 0 THEN
+        O_COD_RET := C_ERR;
+        O_MSG := 'Las fechas se traslapan con otro precio activo.';
+        RETURN;
+      END IF;
     END IF;
 
     UPDATE MUE_PRECIO

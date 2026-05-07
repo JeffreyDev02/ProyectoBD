@@ -1,4 +1,4 @@
-﻿Imports System.Web.Optimization
+Imports System.Web.Optimization
 
 Public Module BundleConfig
     ' Para obtener más información sobre las uniones, visite https://go.microsoft.com/fwlink/?LinkId=301862
@@ -15,8 +15,7 @@ Public Module BundleConfig
         bundles.Add(New ScriptBundle("~/bundles/modernizr").Include(
                     "~/Scripts/modernizr-*"))
 
-        bundles.Add(New Bundle("~/bundles/bootstrap").Include(
-                  "~/Scripts/bootstrap.js"))
+        ' Bootstrap JS: cargado desde _Layout.vbhtml con ~/Scripts/bootstrap.bundle.min.js (incluye Popper). No usar ~/bundles/bootstrap con bootstrap.js suelto.
 
         bundles.Add(New StyleBundle("~/Content/css").Include(
                   "~/Content/bootstrap.css",
