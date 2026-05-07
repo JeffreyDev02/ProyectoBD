@@ -24,3 +24,6 @@ PublishProfiles/*.pubxml.user
 *.log
 Thumbs.db
 Desktop.ini
+
+MueblesOnline\Web.config
+Web.config
