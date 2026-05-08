@@ -1,0 +1,1745 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="PageTitleBrand" xml:space="preserve">
+    <value>Muebles Online</value>
+  </data>
+  <data name="NavBrand" xml:space="preserve">
+    <value>Muebles Online</value>
+  </data>
+  <data name="NavHome" xml:space="preserve">
+    <value>Inicio</value>
+  </data>
+  <data name="NavCatalog" xml:space="preserve">
+    <value>Catálogo</value>
+  </data>
+  <data name="NavCart" xml:space="preserve">
+    <value>Carrito</value>
+  </data>
+  <data name="NavLogin" xml:space="preserve">
+    <value>Login</value>
+  </data>
+  <data name="NavClients" xml:space="preserve">
+    <value>Clientes</value>
+  </data>
+  <data name="NavClientsAdmin" xml:space="preserve">
+    <value>Administración de clientes</value>
+  </data>
+  <data name="NavProfessions" xml:space="preserve">
+    <value>Profesiones</value>
+  </data>
+  <data name="NavUsers" xml:space="preserve">
+    <value>Usuarios</value>
+  </data>
+  <data name="NavProducts" xml:space="preserve">
+    <value>Productos</value>
+  </data>
+  <data name="NavProductsAdmin" xml:space="preserve">
+    <value>Administración de productos</value>
+  </data>
+  <data name="NavCategories" xml:space="preserve">
+    <value>Categorías</value>
+  </data>
+  <data name="NavPrices" xml:space="preserve">
+    <value>Precios/Stock</value>
+  </data>
+  <data name="NavReports" xml:space="preserve">
+    <value>Reportes</value>
+  </data>
+  <data name="NavProfile" xml:space="preserve">
+    <value>Mi perfil</value>
+  </data>
+  <data name="NavChangePassword" xml:space="preserve">
+    <value>Cambiar clave</value>
+  </data>
+  <data name="NavLogout" xml:space="preserve">
+    <value>Salir</value>
+  </data>
+  <data name="FooterCopyright" xml:space="preserve">
+    <value>© {0} · Muebles Online</value>
+  </data>
+  <data name="ModalPurchaseSuccessTitle" xml:space="preserve">
+    <value>COMPRA EXITOSA</value>
+  </data>
+  <data name="ModalCloseAria" xml:space="preserve">
+    <value>Cerrar</value>
+  </data>
+  <data name="ModalReference" xml:space="preserve">
+    <value>Referencia:</value>
+  </data>
+  <data name="ModalValue" xml:space="preserve">
+    <value>Valor:</value>
+  </data>
+  <data name="ModalDescription" xml:space="preserve">
+    <value>Descripción:</value>
+  </data>
+  <data name="ModalPurchaseDefaultDescription" xml:space="preserve">
+    <value>Compra desde portal web.</value>
+  </data>
+  <data name="ModalAccept" xml:space="preserve">
+    <value>Aceptar</value>
+  </data>
+  <data name="LangSpanish" xml:space="preserve">
+    <value>Español</value>
+  </data>
+  <data name="LangEnglish" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="LangSelectorAriaLabel" xml:space="preserve">
+    <value>Idioma</value>
+  </data>
+  <data name="Home_PageTitle" xml:space="preserve">
+    <value>Muebles Online</value>
+  </data>
+  <data name="Home_HeroTitle" xml:space="preserve">
+    <value>Muebles de los Alpes</value>
+  </data>
+  <data name="Home_Lead" xml:space="preserve">
+    <value>Portal web de ventas con catálogo, carrito, pago simulado y reportes administrativos.</value>
+  </data>
+  <data name="Home_BtnCatalog" xml:space="preserve">
+    <value>Ver catálogo</value>
+  </data>
+  <data name="Home_BtnLogin" xml:space="preserve">
+    <value>Ingresar</value>
+  </data>
+  <data name="Home_FeatureClientsTitle" xml:space="preserve">
+    <value>Clientes</value>
+  </data>
+  <data name="Home_FeatureClientsBody" xml:space="preserve">
+    <value>Registro, consulta, actualización y eliminación con reglas de negocio y validaciones.</value>
+  </data>
+  <data name="Home_FeatureProductsTitle" xml:space="preserve">
+    <value>Productos</value>
+  </data>
+  <data name="Home_FeatureProductsBody" xml:space="preserve">
+    <value>Gestión de catálogo, referencias únicas, precios y existencias desde Oracle.</value>
+  </data>
+  <data name="Home_FeaturePurchasesTitle" xml:space="preserve">
+    <value>Compras</value>
+  </data>
+  <data name="Home_FeaturePurchasesBody" xml:space="preserve">
+    <value>Flujo de carrito y checkout con orden, factura, descuento de inventario y correo de confirmación.</value>
+  </data>
+  <data name="About_PageTitle" xml:space="preserve">
+    <value>Acerca de</value>
+  </data>
+  <data name="About_Message" xml:space="preserve">
+    <value>Portal de Muebles de los Alpes (Web + API para Android)</value>
+  </data>
+  <data name="About_Body" xml:space="preserve">
+    <value>Información adicional sobre el proyecto académico y la integración con Oracle.</value>
+  </data>
+  <data name="Contact_PageTitle" xml:space="preserve">
+    <value>Contacto</value>
+  </data>
+  <data name="Contact_Message" xml:space="preserve">
+    <value>Equipo Muebles Online - UMG</value>
+  </data>
+  <data name="Contact_Body" xml:space="preserve">
+    <value>Para soporte o consultas sobre el portal, comunícate con el equipo del proyecto.</value>
+  </data>
+  <data name="Login_PageTitle" xml:space="preserve">
+    <value>Iniciar sesión</value>
+  </data>
+  <data name="Login_Heading" xml:space="preserve">
+    <value>Iniciar sesión</value>
+  </data>
+  <data name="Login_Subtitle" xml:space="preserve">
+    <value>Ingresa con tu usuario para comprar o administrar el portal.</value>
+  </data>
+  <data name="Login_UserLabel" xml:space="preserve">
+    <value>Usuario</value>
+  </data>
+  <data name="Login_PasswordLabel" xml:space="preserve">
+    <value>Contraseña</value>
+  </data>
+  <data name="Login_Submit" xml:space="preserve">
+    <value>Entrar</value>
+  </data>
+  <data name="Login_NoAccount" xml:space="preserve">
+    <value>¿No tienes cuenta?</value>
+  </data>
+  <data name="Login_RegisterLink" xml:space="preserve">
+    <value>Regístrate</value>
+  </data>
+  <data name="Register_PageTitle" xml:space="preserve">
+    <value>Regístrate</value>
+  </data>
+  <data name="Register_Heading" xml:space="preserve">
+    <value>Crea tu cuenta</value>
+  </data>
+  <data name="Register_Subtitle" xml:space="preserve">
+    <value>Regístrate como cliente para comprar en línea. Los campos con * son obligatorios.</value>
+  </data>
+  <data name="Register_ValidationSummaryPrefix" xml:space="preserve">
+    <value>Revisa lo siguiente:</value>
+  </data>
+  <data name="Register_SectionIdentification" xml:space="preserve">
+    <value>Identificación</value>
+  </data>
+  <data name="Register_SectionPersonal" xml:space="preserve">
+    <value>Datos personales</value>
+  </data>
+  <data name="Register_SectionContact" xml:space="preserve">
+    <value>Contacto y dirección</value>
+  </data>
+  <data name="Register_NitHelp" xml:space="preserve">
+    <value>Obligatorio si eliges tipo de documento NIT.</value>
+  </data>
+  <data name="Register_EmailLabel" xml:space="preserve">
+    <value>Correo electrónico *</value>
+  </data>
+  <data name="Register_Submit" xml:space="preserve">
+    <value>Crear cuenta</value>
+  </data>
+  <data name="Register_BackLogin" xml:space="preserve">
+    <value>Volver a iniciar sesión</value>
+  </data>
+  <data name="Catalog_PageTitle" xml:space="preserve">
+    <value>Catálogo de Muebles</value>
+  </data>
+  <data name="Catalog_Heading" xml:space="preserve">
+    <value>Catálogo de muebles</value>
+  </data>
+  <data name="Catalog_Subtitle" xml:space="preserve">
+    <value>Explora productos por referencia, nombre, tipo o material.</value>
+  </data>
+  <data name="Catalog_PlaceholderReference" xml:space="preserve">
+    <value>Referencia</value>
+  </data>
+  <data name="Catalog_PlaceholderName" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Catalog_PlaceholderType" xml:space="preserve">
+    <value>Tipo (Interior/Exterior)</value>
+  </data>
+  <data name="Catalog_PlaceholderMaterial" xml:space="preserve">
+    <value>Material</value>
+  </data>
+  <data name="Catalog_Search" xml:space="preserve">
+    <value>Buscar</value>
+  </data>
+  <data name="Catalog_Clear" xml:space="preserve">
+    <value>Limpiar</value>
+  </data>
+  <data name="Catalog_NoResults" xml:space="preserve">
+    <value>No hay productos para los filtros ingresados.</value>
+  </data>
+  <data name="Catalog_TypeLabel" xml:space="preserve">
+    <value>Tipo</value>
+  </data>
+  <data name="Catalog_MaterialLabel" xml:space="preserve">
+    <value>Material</value>
+  </data>
+  <data name="Catalog_ColorLabel" xml:space="preserve">
+    <value>Color</value>
+  </data>
+  <data name="Catalog_StockLabel" xml:space="preserve">
+    <value>Stock</value>
+  </data>
+  <data name="Catalog_NotAvailable" xml:space="preserve">
+    <value>N/A</value>
+  </data>
+  <data name="Catalog_ViewDetail" xml:space="preserve">
+    <value>Ver detalle</value>
+  </data>
+  <data name="Catalog_ProductRefPrefix" xml:space="preserve">
+    <value>Ref</value>
+  </data>
+  <data name="Cart_PageTitle" xml:space="preserve">
+    <value>Carrito</value>
+  </data>
+  <data name="Cart_Heading" xml:space="preserve">
+    <value>Carrito de compras</value>
+  </data>
+  <data name="Cart_Empty" xml:space="preserve">
+    <value>No hay productos en el carrito.</value>
+  </data>
+  <data name="Cart_ColReference" xml:space="preserve">
+    <value>Referencia</value>
+  </data>
+  <data name="Cart_ColName" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Cart_ColQty" xml:space="preserve">
+    <value>Cantidad</value>
+  </data>
+  <data name="Cart_ColPrice" xml:space="preserve">
+    <value>Precio</value>
+  </data>
+  <data name="Cart_ColTotal" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="Cart_Remove" xml:space="preserve">
+    <value>Quitar</value>
+  </data>
+  <data name="Cart_FooterTotal" xml:space="preserve">
+    <value>Total compra</value>
+  </data>
+  <data name="Cart_ContinueShopping" xml:space="preserve">
+    <value>Continuar compra</value>
+  </data>
+  <data name="Cart_Checkout" xml:space="preserve">
+    <value>Efectuar compra</value>
+  </data>
+  <data name="Error_PageTitle" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="Error_Heading" xml:space="preserve">
+    <value>Error.</value>
+  </data>
+  <data name="Error_Subheading" xml:space="preserve">
+    <value>Error al procesar la solicitud.</value>
+  </data>
+  <data name="Msg_InvalidCredentials" xml:space="preserve">
+    <value>Credenciales inválidas. Verifica tu usuario y contraseña.</value>
+  </data>
+  <data name="Msg_AccountCreated" xml:space="preserve">
+    <value>Cuenta creada correctamente. Ahora puedes iniciar sesión.</value>
+  </data>
+  <data name="Msg_LoginRequiredProfile" xml:space="preserve">
+    <value>Debes iniciar sesión para acceder a tu perfil.</value>
+  </data>
+  <data name="Msg_LoginRequiredProfileEdit" xml:space="preserve">
+    <value>Debes iniciar sesión para actualizar tu perfil.</value>
+  </data>
+  <data name="Msg_LoginRequiredPassword" xml:space="preserve">
+    <value>Debes iniciar sesión para cambiar tu contraseña.</value>
+  </data>
+  <data name="Msg_ProfileLoadFailedDefault" xml:space="preserve">
+    <value>No se pudo cargar tu perfil. Si el problema continúa, verifica que el paquete Oracle incluya PR_USUARIO_MI_PERFIL_OBTENER.</value>
+  </data>
+  <data name="Msg_ProfileSaveFailedDefault" xml:space="preserve">
+    <value>No se pudo guardar el perfil.</value>
+  </data>
+  <data name="Msg_ProfileUpdatedDefault" xml:space="preserve">
+    <value>Perfil actualizado.</value>
+  </data>
+  <data name="Msg_PasswordChangeFailedDefault" xml:space="preserve">
+    <value>No se pudo cambiar la contraseña.</value>
+  </data>
+  <data name="Msg_PasswordUpdatedDefault" xml:space="preserve">
+    <value>Contraseña actualizada.</value>
+  </data>
+  <data name="Msg_NitRequiredCompany" xml:space="preserve">
+    <value>Para persona jurídica debes registrar el NIT.</value>
+  </data>
+  <data name="Msg_DocumentDigits" xml:space="preserve">
+    <value>El número de documento debe tener exactamente 13 dígitos.</value>
+  </data>
+  <data name="Msg_HomePhoneDigits" xml:space="preserve">
+    <value>El teléfono de residencia debe tener exactamente 8 dígitos.</value>
+  </data>
+  <data name="Msg_MobilePhoneDigits" xml:space="preserve">
+    <value>El teléfono celular debe tener exactamente 8 dígitos.</value>
+  </data>
+  <data name="Msg_NitDigits" xml:space="preserve">
+    <value>El NIT debe tener exactamente 8 dígitos.</value>
+  </data>
+  <data name="Msg_LoginDuplicate" xml:space="preserve">
+    <value>El usuario ya existe. Ingresa uno diferente.</value>
+  </data>
+  <data name="Msg_DocumentDuplicate" xml:space="preserve">
+    <value>El número de documento ya está registrado para ese tipo de documento.</value>
+  </data>
+  <data name="Msg_EmailDuplicate" xml:space="preserve">
+    <value>El correo electrónico ya está registrado.</value>
+  </data>
+  <data name="Msg_NitDuplicate" xml:space="preserve">
+    <value>El NIT ya está registrado.</value>
+  </data>
+  <data name="Msg_RegisterFailedDefault" xml:space="preserve">
+    <value>No se pudo registrar la cuenta.</value>
+  </data>
+  <data name="Msg_ProductNotFoundDefault" xml:space="preserve">
+    <value>Producto no encontrado.</value>
+  </data>
+  <data name="Msg_LoginToContinueShopping" xml:space="preserve">
+    <value>Inicia sesión para seguir comprando. ¿No tienes cuenta? ¡Regístrate!</value>
+  </data>
+  <data name="Msg_ProductUnavailableClient" xml:space="preserve">
+    <value>Producto no disponible/sin stock</value>
+  </data>
+  <data name="Msg_ProductNoPriceAdmin" xml:space="preserve">
+    <value>Este producto no tiene precio vigente. Regístralo en el módulo de precios.</value>
+  </data>
+  <data name="Msg_ProductNoStockAdmin" xml:space="preserve">
+    <value>El producto no tiene existencias disponibles.</value>
+  </data>
+  <data name="Msg_OnlyNUnitsAvailable" xml:space="preserve">
+    <value>Solo hay {0} unidad(es) disponibles para este producto.</value>
+  </data>
+  <data name="Msg_ProductAddedToCart" xml:space="preserve">
+    <value>Producto agregado al carrito.</value>
+  </data>
+  <data name="Msg_LoginRequiredPurchase" xml:space="preserve">
+    <value>Debes iniciar sesión para efectuar la compra.</value>
+  </data>
+  <data name="Msg_CartEmptyCheckout" xml:space="preserve">
+    <value>No hay productos en el carrito.</value>
+  </data>
+  <data name="Msg_SelectPaymentValid" xml:space="preserve">
+    <value>Selecciona una forma de pago válida.</value>
+  </data>
+  <data name="Msg_SelectPayment" xml:space="preserve">
+    <value>Selecciona una forma de pago.</value>
+  </data>
+  <data name="Msg_NoPaymentInfo" xml:space="preserve">
+    <value>No se recibió la información de pago.</value>
+  </data>
+  <data name="Msg_CardHolderRequired" xml:space="preserve">
+    <value>Ingresa el nombre del titular.</value>
+  </data>
+  <data name="Msg_CardNumber16" xml:space="preserve">
+    <value>El número de tarjeta debe tener 16 dígitos.</value>
+  </data>
+  <data name="Msg_CvvDigits" xml:space="preserve">
+    <value>El CVV debe tener 3 o 4 dígitos.</value>
+  </data>
+  <data name="Msg_CardExpiryInvalid" xml:space="preserve">
+    <value>La fecha de vencimiento debe tener formato MM/AA y no puede estar vencida.</value>
+  </data>
+  <data name="Msg_PurchaseEmailFailed" xml:space="preserve">
+    <value>La compra se realizó, pero no fue posible enviar el correo de confirmación: {0}</value>
+  </data>
+  <data name="Msg_PurchaseSuccessWithOrder" xml:space="preserve">
+    <value>Compra realizada exitosamente. Orden #{0}</value>
+  </data>
+  <data name="Msg_SyncCartProductMissing" xml:space="preserve">
+    <value>Uno de los productos del carrito ya no existe.</value>
+  </data>
+  <data name="Msg_SyncCartNoPrice" xml:space="preserve">
+    <value>El producto {0} no tiene precio vigente.</value>
+  </data>
+  <data name="Msg_SyncCartNoStock" xml:space="preserve">
+    <value>El producto {0} se quedó sin existencias.</value>
+  </data>
+  <data name="Msg_SyncCartInsufficientStock" xml:space="preserve">
+    <value>El producto {0} solo tiene {1} unidad(es) disponibles.</value>
+  </data>
+  <data name="Register_ProfessionUnspecified" xml:space="preserve">
+    <value>Sin especificar</value>
+  </data>
+  <data name="Msg_ProductCreatedFollowUp" xml:space="preserve">
+    <value> Registra precio y existencias en «Precio/Stock» desde la lista de productos.</value>
+  </data>
+  <data name="Btn_Close" xml:space="preserve">
+    <value>Cerrar</value>
+  </data>
+  <data name="Btn_Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="Btn_Delete" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="Detail_PageTitle" xml:space="preserve">
+    <value>Detalle de mueble</value>
+  </data>
+  <data name="Detail_Reference" xml:space="preserve">
+    <value>Referencia:</value>
+  </data>
+  <data name="Detail_LabelType" xml:space="preserve">
+    <value>Tipo:</value>
+  </data>
+  <data name="Detail_LabelMaterial" xml:space="preserve">
+    <value>Material:</value>
+  </data>
+  <data name="Detail_LabelDescription" xml:space="preserve">
+    <value>Descripción:</value>
+  </data>
+  <data name="Detail_LabelPrice" xml:space="preserve">
+    <value>Precio:</value>
+  </data>
+  <data name="Detail_NoCurrentPrice" xml:space="preserve">
+    <value>Sin precio vigente</value>
+  </data>
+  <data name="Detail_LabelStock" xml:space="preserve">
+    <value>Stock:</value>
+  </data>
+  <data name="Detail_LabelDimensions" xml:space="preserve">
+    <value>Dimensiones (cm):</value>
+  </data>
+  <data name="Detail_LabelWeight" xml:space="preserve">
+    <value>Peso (g):</value>
+  </data>
+  <data name="Detail_AddToCart" xml:space="preserve">
+    <value>Agregar al carrito</value>
+  </data>
+  <data name="Detail_AddToCartDisabledTitle" xml:space="preserve">
+    <value>Producto no disponible/sin stock.</value>
+  </data>
+  <data name="Detail_UnavailableClient" xml:space="preserve">
+    <value>Producto no disponible/sin stock</value>
+  </data>
+  <data name="Detail_RegisterPriceHint" xml:space="preserve">
+    <value>Para comprar este producto, registra un precio vigente en Precio/Stock.</value>
+  </data>
+  <data name="Detail_Back" xml:space="preserve">
+    <value>Atrás</value>
+  </data>
+  <data name="Detail_RecommendedTitle" xml:space="preserve">
+    <value>También te puede interesar</value>
+  </data>
+  <data name="Detail_LoginModalTitle" xml:space="preserve">
+    <value>Inicia sesión para continuar</value>
+  </data>
+  <data name="Checkout_PageTitle" xml:space="preserve">
+    <value>Confirmar compra</value>
+  </data>
+  <data name="Checkout_Heading" xml:space="preserve">
+    <value>Confirmar compra</value>
+  </data>
+  <data name="Checkout_Subtitle" xml:space="preserve">
+    <value>Revisa tus productos y selecciona una forma de pago para completar la orden.</value>
+  </data>
+  <data name="Checkout_ColProduct" xml:space="preserve">
+    <value>Producto</value>
+  </data>
+  <data name="Checkout_ColQty" xml:space="preserve">
+    <value>Cantidad</value>
+  </data>
+  <data name="Checkout_ColPrice" xml:space="preserve">
+    <value>Precio</value>
+  </data>
+  <data name="Checkout_ColLineTotal" xml:space="preserve">
+    <value>Total línea</value>
+  </data>
+  <data name="Checkout_GrandTotal" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="Checkout_EmptyWarning" xml:space="preserve">
+    <value>No hay productos en el carrito. Regresa al catálogo para agregar productos.</value>
+  </data>
+  <data name="Checkout_GoCatalog" xml:space="preserve">
+    <value>Ir al catálogo</value>
+  </data>
+  <data name="Checkout_PaymentMethod" xml:space="preserve">
+    <value>Forma de pago</value>
+  </data>
+  <data name="Checkout_DescriptionLabel" xml:space="preserve">
+    <value>Descripción</value>
+  </data>
+  <data name="Checkout_DescriptionHint" xml:space="preserve">
+    <value>Se genera automáticamente con los productos del carrito.</value>
+  </data>
+  <data name="Checkout_CardHolder" xml:space="preserve">
+    <value>Titular de la tarjeta</value>
+  </data>
+  <data name="Checkout_CardHolderPlaceholder" xml:space="preserve">
+    <value>Nombre como aparece en la tarjeta</value>
+  </data>
+  <data name="Checkout_CardNumber" xml:space="preserve">
+    <value>Número de tarjeta</value>
+  </data>
+  <data name="Checkout_CardExpiry" xml:space="preserve">
+    <value>Vencimiento (MM/AA)</value>
+  </data>
+  <data name="Checkout_Cvv" xml:space="preserve">
+    <value>CVV</value>
+  </data>
+  <data name="Checkout_SimulatedNote" xml:space="preserve">
+    <value>Pago simulado: no se conecta con una entidad bancaria real.</value>
+  </data>
+  <data name="Checkout_BackCart" xml:space="preserve">
+    <value>Volver al carrito</value>
+  </data>
+  <data name="Checkout_PaySimulated" xml:space="preserve">
+    <value>Pagar (simulado)</value>
+  </data>
+  <data name="Profile_PageTitle" xml:space="preserve">
+    <value>Mi perfil</value>
+  </data>
+  <data name="Profile_Heading" xml:space="preserve">
+    <value>Mi perfil</value>
+  </data>
+  <data name="Profile_Subtitle" xml:space="preserve">
+    <value>Puedes actualizar tus datos personales y el correo de contacto.</value>
+  </data>
+  <data name="Profile_SectionAccount" xml:space="preserve">
+    <value>Cuenta</value>
+  </data>
+  <data name="Profile_UserLabel" xml:space="preserve">
+    <value>Usuario</value>
+  </data>
+  <data name="Profile_UserTypeLabel" xml:space="preserve">
+    <value>Tipo de usuario</value>
+  </data>
+  <data name="Profile_EmailShortLabel" xml:space="preserve">
+    <value>Correo</value>
+  </data>
+  <data name="Profile_EmailPlaceholder" xml:space="preserve">
+    <value>correo@dominio.com</value>
+  </data>
+  <data name="Profile_SectionPersonal" xml:space="preserve">
+    <value>Datos personales</value>
+  </data>
+  <data name="Profile_FirstName" xml:space="preserve">
+    <value>Primer nombre</value>
+  </data>
+  <data name="Profile_MiddleName" xml:space="preserve">
+    <value>Segundo nombre</value>
+  </data>
+  <data name="Profile_LastName" xml:space="preserve">
+    <value>Primer apellido</value>
+  </data>
+  <data name="Profile_SecondLastName" xml:space="preserve">
+    <value>Segundo apellido</value>
+  </data>
+  <data name="Profile_SectionContact" xml:space="preserve">
+    <value>Contacto y dirección</value>
+  </data>
+  <data name="Profile_HomePhone" xml:space="preserve">
+    <value>Tel. residencia</value>
+  </data>
+  <data name="Profile_MobilePhone" xml:space="preserve">
+    <value>Tel. celular</value>
+  </data>
+  <data name="Profile_Zone" xml:space="preserve">
+    <value>Zona</value>
+  </data>
+  <data name="Profile_Municipality" xml:space="preserve">
+    <value>Municipio</value>
+  </data>
+  <data name="Profile_Department" xml:space="preserve">
+    <value>Departamento</value>
+  </data>
+  <data name="Profile_City" xml:space="preserve">
+    <value>Ciudad</value>
+  </data>
+  <data name="Profile_Country" xml:space="preserve">
+    <value>País</value>
+  </data>
+  <data name="Profile_Save" xml:space="preserve">
+    <value>Guardar cambios</value>
+  </data>
+  <data name="ChPwd_PageTitle" xml:space="preserve">
+    <value>Cambiar contraseña</value>
+  </data>
+  <data name="ChPwd_Heading" xml:space="preserve">
+    <value>Cambiar contraseña</value>
+  </data>
+  <data name="ChPwd_Subtitle" xml:space="preserve">
+    <value>Por seguridad, valida tu contraseña actual antes de guardar la nueva.</value>
+  </data>
+  <data name="ChPwd_Current" xml:space="preserve">
+    <value>Contraseña actual</value>
+  </data>
+  <data name="ChPwd_New" xml:space="preserve">
+    <value>Nueva contraseña</value>
+  </data>
+  <data name="ChPwd_Confirm" xml:space="preserve">
+    <value>Confirmar nueva contraseña</value>
+  </data>
+  <data name="ChPwd_Submit" xml:space="preserve">
+    <value>Actualizar contraseña</value>
+  </data>
+  <data name="ChPwd_Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="Clients_PageTitle" xml:space="preserve">
+    <value>Administración de clientes</value>
+  </data>
+  <data name="Clients_Heading" xml:space="preserve">
+    <value>Administración de clientes</value>
+  </data>
+  <data name="Clients_Subtitle" xml:space="preserve">
+    <value>Registro, búsqueda, actualización y eliminación de clientes.</value>
+  </data>
+  <data name="Clients_New" xml:space="preserve">
+    <value>Nuevo cliente</value>
+  </data>
+  <data name="Clients_PlaceholderDoc" xml:space="preserve">
+    <value>No. documento (parte)</value>
+  </data>
+  <data name="Clients_PlaceholderName" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Clients_PlaceholderEmail" xml:space="preserve">
+    <value>Correo</value>
+  </data>
+  <data name="Clients_Search" xml:space="preserve">
+    <value>Buscar</value>
+  </data>
+  <data name="Clients_Clear" xml:space="preserve">
+    <value>Limpiar</value>
+  </data>
+  <data name="Clients_NoResults" xml:space="preserve">
+    <value>No se encontraron clientes con los filtros aplicados.</value>
+  </data>
+  <data name="Clients_ColDocument" xml:space="preserve">
+    <value>No. documento</value>
+  </data>
+  <data name="Clients_ColName" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Clients_ColEmail" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="Clients_View" xml:space="preserve">
+    <value>Ver</value>
+  </data>
+  <data name="Clients_Edit" xml:space="preserve">
+    <value>Editar</value>
+  </data>
+  <data name="Clients_Delete" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="Clients_ModalDeleteTitle" xml:space="preserve">
+    <value>Confirmar eliminación</value>
+  </data>
+  <data name="Clients_DeleteConfirmJs" xml:space="preserve">
+    <value>¿Eliminar a {0}? Esta acción no se puede deshacer.</value>
+  </data>
+  <data name="Btn_Save" xml:space="preserve">
+    <value>Guardar</value>
+  </data>
+  <data name="Btn_Update" xml:space="preserve">
+    <value>Actualizar</value>
+  </data>
+  <data name="Msg_ClientNotFoundDefault" xml:space="preserve">
+    <value>Cliente no encontrado.</value>
+  </data>
+  <data name="Msg_ClientCreateFailed" xml:space="preserve">
+    <value>No se pudo registrar el cliente.</value>
+  </data>
+  <data name="Msg_ClientUpdateFailed" xml:space="preserve">
+    <value>No se pudo actualizar el cliente.</value>
+  </data>
+  <data name="Msg_NitMandatoryLegal" xml:space="preserve">
+    <value>El NIT es obligatorio para persona jurídica.</value>
+  </data>
+  <data name="Msg_DuplicateDataBatch" xml:space="preserve">
+    <value>Ya existe un dato duplicado. Verifica usuario, documento y correo.</value>
+  </data>
+  <data name="Msg_OracleNumericField" xml:space="preserve">
+    <value>Un dato numérico excede el tamaño permitido. Verifica teléfono (8), DPI (13) y NIT (8).</value>
+  </data>
+  <data name="Msg_DocumentTypeCode" xml:space="preserve">
+    <value>Documento (código {0})</value>
+  </data>
+  <data name="ClientCreate_PageTitle" xml:space="preserve">
+    <value>Nuevo cliente</value>
+  </data>
+  <data name="ClientCreate_Subtitle" xml:space="preserve">
+    <value>Proceso: registro con documento único, contacto y ubicación. Los campos marcados con * son obligatorios.</value>
+  </data>
+  <data name="ClientEdit_PageTitle" xml:space="preserve">
+    <value>Editar cliente</value>
+  </data>
+  <data name="ClientEdit_Subtitle" xml:space="preserve">
+    <value>Mismos datos que en alta. La contraseña no se cambia aquí (usa «Cambiar clave» desde la cuenta del usuario). Los campos con * son obligatorios.</value>
+  </data>
+  <data name="ClientForm_NitHelpCreate" xml:space="preserve">
+    <value>Obligatorio si eliges tipo de documento NIT (persona jurídica); déjalo en blanco si es DPI.</value>
+  </data>
+  <data name="ClientForm_NitHelpEdit" xml:space="preserve">
+    <value>Obligatorio si el tipo de documento es NIT (persona jurídica); déjalo en blanco si es DPI.</value>
+  </data>
+  <data name="ClientDetail_PageTitle" xml:space="preserve">
+    <value>Detalle de cliente</value>
+  </data>
+  <data name="ClientDetail_Heading" xml:space="preserve">
+    <value>Cliente</value>
+  </data>
+  <data name="ClientDetail_Subtitle" xml:space="preserve">
+    <value>Consulta de información (solo lectura).</value>
+  </data>
+  <data name="ClientDetail_SectionId" xml:space="preserve">
+    <value>Identificación</value>
+  </data>
+  <data name="ClientDetail_LabelDocType" xml:space="preserve">
+    <value>Tipo de documento</value>
+  </data>
+  <data name="ClientDetail_LabelDocNo" xml:space="preserve">
+    <value>No. documento</value>
+  </data>
+  <data name="ClientDetail_LabelNit" xml:space="preserve">
+    <value>NIT</value>
+  </data>
+  <data name="ClientDetail_LabelLogin" xml:space="preserve">
+    <value>Usuario (login)</value>
+  </data>
+  <data name="ClientDetail_LabelStatus" xml:space="preserve">
+    <value>Estado</value>
+  </data>
+  <data name="ClientDetail_StatusActive" xml:space="preserve">
+    <value>Activo</value>
+  </data>
+  <data name="ClientDetail_StatusInactive" xml:space="preserve">
+    <value>Inactivo</value>
+  </data>
+  <data name="ClientDetail_SectionPersonal" xml:space="preserve">
+    <value>Datos personales</value>
+  </data>
+  <data name="ClientDetail_FullNameLabel" xml:space="preserve">
+    <value>Nombre completo</value>
+  </data>
+  <data name="ClientDetail_LabelProfession" xml:space="preserve">
+    <value>Profesión</value>
+  </data>
+  <data name="ClientDetail_LabelBirthDate" xml:space="preserve">
+    <value>Fecha de nacimiento</value>
+  </data>
+  <data name="ClientDetail_SectionContact" xml:space="preserve">
+    <value>Contacto y dirección</value>
+  </data>
+  <data name="ClientDetail_LabelEmail" xml:space="preserve">
+    <value>Correo electrónico</value>
+  </data>
+  <data name="ClientDetail_LabelHomePhone" xml:space="preserve">
+    <value>Teléfono de residencia</value>
+  </data>
+  <data name="ClientDetail_LabelMobilePhone" xml:space="preserve">
+    <value>Teléfono celular</value>
+  </data>
+  <data name="ClientDetail_BackList" xml:space="preserve">
+    <value>Volver al listado</value>
+  </data>
+  <data name="ClientDetail_EditBtn" xml:space="preserve">
+    <value>Editar</value>
+  </data>
+  <data name="ClientDetail_EmptyDash" xml:space="preserve">
+    <value>—</value>
+  </data>
+  <data name="ProdAdmin_PageTitle" xml:space="preserve">
+    <value>Administración de productos</value>
+  </data>
+  <data name="ProdAdmin_New" xml:space="preserve">
+    <value>Nuevo producto</value>
+  </data>
+  <data name="ProdAdmin_NoResults" xml:space="preserve">
+    <value>No se encontraron productos con los filtros aplicados.</value>
+  </data>
+  <data name="ProdAdmin_ColType" xml:space="preserve">
+    <value>Tipo</value>
+  </data>
+  <data name="ProdAdmin_ColReference" xml:space="preserve">
+    <value>Referencia</value>
+  </data>
+  <data name="ProdAdmin_ColName" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="ProdAdmin_RegistroPrecios" xml:space="preserve">
+    <value>Registro precios</value>
+  </data>
+  <data name="Admin_DeleteProductJs" xml:space="preserve">
+    <value>¿Eliminar el producto {0}? Esta acción no se puede deshacer.</value>
+  </data>
+  <data name="CatAdmin_PageTitle" xml:space="preserve">
+    <value>Categorías de producto</value>
+  </data>
+  <data name="CatAdmin_Subtitle" xml:space="preserve">
+    <value>Catálogo que alimenta el selector en Productos. Tipos de ejemplo: SALA, Exterior, etc.</value>
+  </data>
+  <data name="CatAdmin_New" xml:space="preserve">
+    <value>Nueva categoría</value>
+  </data>
+  <data name="CatAdmin_PlaceholderFilter" xml:space="preserve">
+    <value>Filtrar por tipo (parte del texto)</value>
+  </data>
+  <data name="CatAdmin_Filter" xml:space="preserve">
+    <value>Filtrar</value>
+  </data>
+  <data name="CatAdmin_NoResults" xml:space="preserve">
+    <value>No hay categorías registradas para el filtro actual.</value>
+  </data>
+  <data name="CatAdmin_ColId" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="CatAdmin_ColActions" xml:space="preserve">
+    <value>Acciones</value>
+  </data>
+  <data name="Admin_DeleteCategoryJs" xml:space="preserve">
+    <value>¿Eliminar la categoría {0}? Si hay productos usando esta categoría, Oracle puede rechazar la eliminación. Esta acción no se puede deshacer.</value>
+  </data>
+  <data name="PriceAdmin_PageTitle" xml:space="preserve">
+    <value>Registro de precios</value>
+  </data>
+  <data name="PriceAdmin_Subtitle" xml:space="preserve">
+    <value>Pantalla adicional para administrar vigencias de precio y existencias por mueble.</value>
+  </data>
+  <data name="PriceAdmin_InfoAlert" xml:space="preserve">
+    <value>Usa «Nuevo precio» para manejar histórico de vigencias, o «Precio/Stock» desde productos para actualización rápida.</value>
+  </data>
+  <data name="PriceAdmin_New" xml:space="preserve">
+    <value>Nuevo precio</value>
+  </data>
+  <data name="PriceAdmin_PlaceholderProductId" xml:space="preserve">
+    <value>Producto ID</value>
+  </data>
+  <data name="PriceAdmin_DataLabel" xml:space="preserve">
+    <value>#{0} / producto {1}</value>
+  </data>
+  <data name="PriceAdmin_NoResults" xml:space="preserve">
+    <value>No hay registros de precios para el filtro actual.</value>
+  </data>
+  <data name="PriceAdmin_ColPriceId" xml:space="preserve">
+    <value>Precio ID</value>
+  </data>
+  <data name="PriceAdmin_ColProductId" xml:space="preserve">
+    <value>Producto ID</value>
+  </data>
+  <data name="PriceAdmin_ColValue" xml:space="preserve">
+    <value>Valor</value>
+  </data>
+  <data name="PriceAdmin_ColStart" xml:space="preserve">
+    <value>Fecha inicio</value>
+  </data>
+  <data name="PriceAdmin_ColEnd" xml:space="preserve">
+    <value>Fecha fin</value>
+  </data>
+  <data name="PriceAdmin_ColActive" xml:space="preserve">
+    <value>Activo</value>
+  </data>
+  <data name="Common_Yes" xml:space="preserve">
+    <value>Sí</value>
+  </data>
+  <data name="Common_No" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="Admin_DeletePriceJs" xml:space="preserve">
+    <value>¿Eliminar el registro de precio {0}? Esta acción no se puede deshacer.</value>
+  </data>
+  <data name="UsersAdmin_PageTitle" xml:space="preserve">
+    <value>Administración de usuarios</value>
+  </data>
+  <data name="UsersAdmin_Subtitle" xml:space="preserve">
+    <value>Gestión de cuentas del sistema y asignación de roles.</value>
+  </data>
+  <data name="UsersAdmin_New" xml:space="preserve">
+    <value>Nuevo usuario</value>
+  </data>
+  <data name="UsersAdmin_PlaceholderDoc" xml:space="preserve">
+    <value>Documento</value>
+  </data>
+  <data name="UsersAdmin_PlaceholderRole" xml:space="preserve">
+    <value>Rol</value>
+  </data>
+  <data name="UsersAdmin_NoResults" xml:space="preserve">
+    <value>No se encontraron usuarios.</value>
+  </data>
+  <data name="UsersAdmin_ColUser" xml:space="preserve">
+    <value>Usuario</value>
+  </data>
+  <data name="UsersAdmin_ColRole" xml:space="preserve">
+    <value>Rol</value>
+  </data>
+  <data name="UsersAdmin_ColType" xml:space="preserve">
+    <value>Tipo</value>
+  </data>
+  <data name="UsersAdmin_ColActive" xml:space="preserve">
+    <value>Activo</value>
+  </data>
+  <data name="UsersAdmin_Deactivate" xml:space="preserve">
+    <value>Inactivar</value>
+  </data>
+  <data name="UsersAdmin_Activate" xml:space="preserve">
+    <value>Activar</value>
+  </data>
+  <data name="UsersAdmin_DeleteConfirm" xml:space="preserve">
+    <value>¿Seguro que deseas eliminar este usuario?</value>
+  </data>
+  <data name="ProfAdmin_PageTitle" xml:space="preserve">
+    <value>Profesiones</value>
+  </data>
+  <data name="ProfAdmin_Heading" xml:space="preserve">
+    <value>Catálogo de profesiones</value>
+  </data>
+  <data name="ProfAdmin_Subtitle" xml:space="preserve">
+    <value>Administra las profesiones para que aparezcan como opción en el alta/edición de clientes.</value>
+  </data>
+  <data name="ProfAdmin_New" xml:space="preserve">
+    <value>Nueva profesión</value>
+  </data>
+  <data name="ProfAdmin_PlaceholderName" xml:space="preserve">
+    <value>Filtrar por nombre</value>
+  </data>
+  <data name="ProfAdmin_NoResults" xml:space="preserve">
+    <value>No hay profesiones registradas para el filtro actual.</value>
+  </data>
+  <data name="ProfAdmin_ColSpecialty" xml:space="preserve">
+    <value>Especialidad</value>
+  </data>
+  <data name="ProfAdmin_ColDescription" xml:space="preserve">
+    <value>Descripción</value>
+  </data>
+  <data name="Admin_DeleteProfessionJs" xml:space="preserve">
+    <value>¿Eliminar la profesión «{0}»? Esta acción no se puede deshacer.</value>
+  </data>
+  <data name="Report_PageTitle" xml:space="preserve">
+    <value>Reportes</value>
+  </data>
+  <data name="Report_IndexSubtitle" xml:space="preserve">
+    <value>Selecciona el tipo de reporte y ejecuta filtros en una sola pantalla.</value>
+  </data>
+  <data name="Report_CardSalesByType" xml:space="preserve">
+    <value>Ventas diarias por tipo</value>
+  </data>
+  <data name="Report_CardTopProduct" xml:space="preserve">
+    <value>Producto más vendido</value>
+  </data>
+  <data name="Report_CardPurchasesByClient" xml:space="preserve">
+    <value>Compras por cliente</value>
+  </data>
+  <data name="Report_CardCashClosures" xml:space="preserve">
+    <value>Cierre de cajas</value>
+  </data>
+  <data name="Report_CardCashClosuresDesc" xml:space="preserve">
+    <value>Consulta consolidada de cierres registrados.</value>
+  </data>
+  <data name="Report_CardMarketingLtv" xml:space="preserve">
+    <value>Marketing - LTV</value>
+  </data>
+  <data name="Report_CardMarketingActivity" xml:space="preserve">
+    <value>Marketing - Actividad</value>
+  </data>
+  <data name="Report_CardMarketingRetention" xml:space="preserve">
+    <value>Marketing - Retención</value>
+  </data>
+  <data name="Report_CardMarketingCohort" xml:space="preserve">
+    <value>Marketing - Cohorte</value>
+  </data>
+  <data name="Report_CardMarketingRemarketing" xml:space="preserve">
+    <value>Marketing - Remarketing</value>
+  </data>
+  <data name="Report_CardRemarketingHint" xml:space="preserve">
+    <value>Rendimiento por fuente de eventos (presencia web/app) y conversiones atribuidas.</value>
+  </data>
+  <data name="Report_PlaceholderCityOptional" xml:space="preserve">
+    <value>Ciudad (opcional)</value>
+  </data>
+  <data name="Report_PlaceholderClientId" xml:space="preserve">
+    <value>ID del cliente</value>
+  </data>
+  <data name="Report_Generate" xml:space="preserve">
+    <value>Generar</value>
+  </data>
+  <data name="Report_GenerateLtv" xml:space="preserve">
+    <value>Generar LTV</value>
+  </data>
+  <data name="Report_GenerateActivity" xml:space="preserve">
+    <value>Generar Actividad</value>
+  </data>
+  <data name="Report_GenerateRetention" xml:space="preserve">
+    <value>Generar Retención</value>
+  </data>
+  <data name="Report_GenerateCohort" xml:space="preserve">
+    <value>Generar Cohorte</value>
+  </data>
+  <data name="Report_GenerateRemarketing" xml:space="preserve">
+    <value>Generar Remarketing</value>
+  </data>
+  <data name="Report_ViewCashClosures" xml:space="preserve">
+    <value>Ver reporte</value>
+  </data>
+  <data name="Report_BackToReports" xml:space="preserve">
+    <value>Volver a reportes</value>
+  </data>
+  <data name="Report_NoData" xml:space="preserve">
+    <value>No hay datos para el criterio seleccionado.</value>
+  </data>
+  <data name="Report_Title_SalesByType" xml:space="preserve">
+    <value>Ventas diarias por tipo</value>
+  </data>
+  <data name="Report_Title_TopProduct" xml:space="preserve">
+    <value>Producto más vendido</value>
+  </data>
+  <data name="Report_Title_PurchasesByClient" xml:space="preserve">
+    <value>Compras por cliente</value>
+  </data>
+  <data name="Report_Title_CashClosures" xml:space="preserve">
+    <value>Reporte de cierre de cajas</value>
+  </data>
+  <data name="Report_Title_MarketingBundle" xml:space="preserve">
+    <value>Reporte marketing (LTV/Actividad/Retención/Cohorte/Remarketing)</value>
+  </data>
+  <data name="Report_Title_MarketingLtv" xml:space="preserve">
+    <value>Reporte de Marketing - LTV</value>
+  </data>
+  <data name="Report_Title_MarketingActivity" xml:space="preserve">
+    <value>Reporte de Marketing - Actividad</value>
+  </data>
+  <data name="Report_Title_MarketingRetention" xml:space="preserve">
+    <value>Reporte de Marketing - Retención</value>
+  </data>
+  <data name="Report_Title_MarketingCohort" xml:space="preserve">
+    <value>Reporte de Marketing - Cohorte</value>
+  </data>
+  <data name="Report_Title_MarketingRemarketing" xml:space="preserve">
+    <value>Reporte de Marketing - Remarketing</value>
+  </data>
+  <data name="Report_AllCities" xml:space="preserve">
+    <value>Todas las ciudades</value>
+  </data>
+  <data name="Report_SalesMainHeading" xml:space="preserve">
+    <value>Reporte de ventas diarias por tipo de mueble</value>
+  </data>
+  <data name="Report_BackShort" xml:space="preserve">
+    <value>Volver</value>
+  </data>
+  <data name="Report_SalesSectionPrefix" xml:space="preserve">
+    <value>Tipo mueble </value>
+  </data>
+  <data name="Report_ColName" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Report_ColQty" xml:space="preserve">
+    <value>Cantidad</value>
+  </data>
+  <data name="Report_ColUnitCost" xml:space="preserve">
+    <value>Costo Unitario</value>
+  </data>
+  <data name="Report_ColTotalCost" xml:space="preserve">
+    <value>Costo Total</value>
+  </data>
+  <data name="Report_MetaCity" xml:space="preserve">
+    <value>Ciudad:</value>
+  </data>
+  <data name="Report_MetaGeneratedAt" xml:space="preserve">
+    <value>Fecha generación:</value>
+  </data>
+  <data name="Report_MetaStartDate" xml:space="preserve">
+    <value>Fecha inicio:</value>
+  </data>
+  <data name="Report_MetaEndDate" xml:space="preserve">
+    <value>Fecha fin:</value>
+  </data>
+  <data name="Report_GrandTotalPesos" xml:space="preserve">
+    <value>TOTAL (en pesos):</value>
+  </data>
+  <data name="Report_BrandMueblesAlpes" xml:space="preserve">
+    <value>Muebles ALPES</value>
+  </data>
+  <data name="DocumentType_Dpi" xml:space="preserve">
+    <value>DPI</value>
+  </data>
+  <data name="DocumentType_Nit" xml:space="preserve">
+    <value>NIT</value>
+  </data>
+  <data name="Prof_Unspecified" xml:space="preserve">
+    <value>Sin especificar</value>
+  </data>
+  <data name="Msg_ClientLegalNitRequired" xml:space="preserve">
+    <value>Para persona jurídica debes registrar el NIT.</value>
+  </data>
+  <data name="Msg_DocumentMustBe13Digits" xml:space="preserve">
+    <value>El número de documento debe tener exactamente 13 dígitos.</value>
+  </data>
+  <data name="Msg_HomePhone8Digits" xml:space="preserve">
+    <value>El teléfono de residencia debe tener exactamente 8 dígitos.</value>
+  </data>
+  <data name="Msg_MobilePhone8Digits" xml:space="preserve">
+    <value>El teléfono celular debe tener exactamente 8 dígitos.</value>
+  </data>
+  <data name="Msg_Nit8Digits" xml:space="preserve">
+    <value>El NIT debe tener exactamente 8 dígitos.</value>
+  </data>
+  <data name="Msg_LoginExists" xml:space="preserve">
+    <value>El usuario ya existe. Ingresa uno diferente.</value>
+  </data>
+  <data name="Msg_DocumentDuplicate" xml:space="preserve">
+    <value>El número de documento ya está registrado para ese tipo de documento.</value>
+  </data>
+  <data name="Msg_EmailDuplicate" xml:space="preserve">
+    <value>El correo electrónico ya está registrado.</value>
+  </data>
+  <data name="Msg_NitDuplicate" xml:space="preserve">
+    <value>El NIT ya está registrado.</value>
+  </data>
+  <data name="Report_TopProductMainHeading" xml:space="preserve">
+    <value>Reporte del producto más vendido</value>
+  </data>
+  <data name="Report_TopProduct_ColCity" xml:space="preserve">
+    <value>Ciudad</value>
+  </data>
+  <data name="Report_TopProduct_ColFurnitureType" xml:space="preserve">
+    <value>Tipo mueble</value>
+  </data>
+  <data name="Report_TopProduct_ColProductName" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="CatAdmin_ColName" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="ProfAdmin_ColId" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="ProfAdmin_ColName" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="UsersAdmin_ColFullName" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Report_Purchases_MainHeading" xml:space="preserve">
+    <value>Reporte de compras por cliente</value>
+  </data>
+  <data name="Report_Purchases_NoData" xml:space="preserve">
+    <value>No hay compras para el cliente seleccionado.</value>
+  </data>
+  <data name="Report_Purchases_MetaClientId" xml:space="preserve">
+    <value>Cliente (ID):</value>
+  </data>
+  <data name="Report_Purchases_MetaClientName" xml:space="preserve">
+    <value>Nombre cliente:</value>
+  </data>
+  <data name="Report_Purchases_MetaDocument" xml:space="preserve">
+    <value>Documento:</value>
+  </data>
+  <data name="Report_Purchases_ColPurchaseDate" xml:space="preserve">
+    <value>Fecha de compra</value>
+  </data>
+  <data name="Report_Purchases_ColPurchaseValue" xml:space="preserve">
+    <value>Valor de la compra</value>
+  </data>
+  <data name="Report_Purchases_ColPaymentMethod" xml:space="preserve">
+    <value>Forma de pago</value>
+  </data>
+  <data name="Report_Purchases_ColItemsIncluded" xml:space="preserve">
+    <value>Muebles incluidos</value>
+  </data>
+  <data name="Report_Cash_NoData" xml:space="preserve">
+    <value>No hay cierres de caja registrados.</value>
+  </data>
+  <data name="Report_Cash_MetaTotalClosures" xml:space="preserve">
+    <value>Total cierres:</value>
+  </data>
+  <data name="Report_Cash_MetaTotalInitial" xml:space="preserve">
+    <value>Total monto inicial:</value>
+  </data>
+  <data name="Report_Cash_MetaTotalFinal" xml:space="preserve">
+    <value>Total monto final:</value>
+  </data>
+  <data name="Report_Cash_ColCloseId" xml:space="preserve">
+    <value># Cierre</value>
+  </data>
+  <data name="Report_Cash_ColBranch" xml:space="preserve">
+    <value>Sede</value>
+  </data>
+  <data name="Report_Cash_ColStart" xml:space="preserve">
+    <value>Fecha inicio</value>
+  </data>
+  <data name="Report_Cash_ColEnd" xml:space="preserve">
+    <value>Fecha fin</value>
+  </data>
+  <data name="Report_Cash_ColInitial" xml:space="preserve">
+    <value>Monto inicial</value>
+  </data>
+  <data name="Report_Cash_ColFinal" xml:space="preserve">
+    <value>Monto final</value>
+  </data>
+  <data name="Report_Cash_ColDiff" xml:space="preserve">
+    <value>Diferencia</value>
+  </data>
+  <data name="Report_MetaRange" xml:space="preserve">
+    <value>Rango:</value>
+  </data>
+  <data name="Report_MetaClientsAnalyzed" xml:space="preserve">
+    <value>Clientes analizados:</value>
+  </data>
+  <data name="Report_MetaAccumulatedRevenue" xml:space="preserve">
+    <value>Ingresos acumulados:</value>
+  </data>
+  <data name="Report_Mkt_ColId" xml:space="preserve">
+    <value>ID</value>
+  </data>
+  <data name="Report_Mkt_ColCustomer" xml:space="preserve">
+    <value>Cliente</value>
+  </data>
+  <data name="Report_Mkt_ColPurchases" xml:space="preserve">
+    <value>Compras</value>
+  </data>
+  <data name="Report_Mkt_ColTotalRevenue" xml:space="preserve">
+    <value>Ingreso total</value>
+  </data>
+  <data name="Report_Mkt_ColAvgTicket" xml:space="preserve">
+    <value>Ticket promedio</value>
+  </data>
+  <data name="Report_Mkt_ColFirstPurchase" xml:space="preserve">
+    <value>Primera compra</value>
+  </data>
+  <data name="Report_Mkt_ColLastPurchase" xml:space="preserve">
+    <value>Última compra</value>
+  </data>
+  <data name="Report_Mkt_ColLtvEstimated" xml:space="preserve">
+    <value>LTV estimado</value>
+  </data>
+  <data name="Report_MktLtv_NoData" xml:space="preserve">
+    <value>No hay compras en el rango de fechas para calcular LTV.</value>
+  </data>
+  <data name="Report_MktActivity_NoData" xml:space="preserve">
+    <value>No hay actividad de usuarios en el rango de fechas.</value>
+  </data>
+  <data name="Report_MktRetention_NoData" xml:space="preserve">
+    <value>No hay datos de retención en el rango seleccionado.</value>
+  </data>
+  <data name="Report_MktCohort_NoData" xml:space="preserve">
+    <value>No hay datos para análisis de cohorte en el rango seleccionado.</value>
+  </data>
+  <data name="Report_MktRemarketing_NoData" xml:space="preserve">
+    <value>No hay eventos de aplicación en el rango de fechas para armar el tablero de remarketing.</value>
+  </data>
+  <data name="Common_NotAvailable" xml:space="preserve">
+    <value>N/D</value>
+  </data>
+  <data name="Common_EmDash" xml:space="preserve">
+    <value>—</value>
+  </data>
+  <data name="ProdForm_SelectCategory" xml:space="preserve">
+    <value>Selecciona categoría</value>
+  </data>
+  <data name="ProdForm_PhotoReplaceHint" xml:space="preserve">
+    <value>Ya hay una foto guardada. Sube un archivo nuevo solo si deseas reemplazarla.</value>
+  </data>
+  <data name="ProdForm_SectionId" xml:space="preserve">
+    <value>Identificación</value>
+  </data>
+  <data name="ProdForm_SectionDimensionsWeight" xml:space="preserve">
+    <value>Dimensiones y peso</value>
+  </data>
+  <data name="ProdForm_SectionDescriptionPhoto" xml:space="preserve">
+    <value>Descripción y foto</value>
+  </data>
+  <data name="ProdForm_LabelCategoryStar" xml:space="preserve">
+    <value>Categoría *</value>
+  </data>
+  <data name="ProdForm_LabelProductPhoto" xml:space="preserve">
+    <value>Foto del producto</value>
+  </data>
+  <data name="ProdEdit_PageTitle" xml:space="preserve">
+    <value>Editar producto</value>
+  </data>
+  <data name="ProdCreate_Subtitle" xml:space="preserve">
+    <value>Según el enunciado, el alta del mueble no incluye precio ni inventario; regístralos después en «Precio/Stock». Los campos con * son obligatorios.</value>
+  </data>
+  <data name="ProdEdit_Subtitle" xml:space="preserve">
+    <value>Modifica la ficha técnica y de identificación del mueble (precio y existencias no se editan aquí; usá «Precio/Stock»). Los campos con * son obligatorios.</value>
+  </data>
+  <data name="ProdDetail_PageTitle" xml:space="preserve">
+    <value>Detalle de producto</value>
+  </data>
+  <data name="ProdDetail_Subtitle" xml:space="preserve">
+    <value>Consulta de la información completa del mueble.</value>
+  </data>
+  <data name="ProdDetail_NotDefined" xml:space="preserve">
+    <value>No definido</value>
+  </data>
+  <data name="ProdDetail_LabelPhoto" xml:space="preserve">
+    <value>Foto</value>
+  </data>
+  <data name="ProdDetail_PhotoAlt" xml:space="preserve">
+    <value>Fotografía del producto {0}</value>
+  </data>
+  <data name="ProdDetail_NoPhotoRegistered" xml:space="preserve">
+    <value>Este producto no tiene foto registrada.</value>
+  </data>
+  <data name="ProdDetail_LabelReference" xml:space="preserve">
+    <value>Referencia</value>
+  </data>
+  <data name="ProdDetail_LabelName" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="ProdDetail_LabelTypeCategory" xml:space="preserve">
+    <value>Tipo (categoría)</value>
+  </data>
+  <data name="ProdDetail_LabelMaterial" xml:space="preserve">
+    <value>Material</value>
+  </data>
+  <data name="ProdDetail_LabelColor" xml:space="preserve">
+    <value>Color</value>
+  </data>
+  <data name="ProdDetail_SectionPriceStock" xml:space="preserve">
+    <value>Precio e inventario</value>
+  </data>
+  <data name="ProdDetail_LabelCurrentPrice" xml:space="preserve">
+    <value>Precio vigente</value>
+  </data>
+  <data name="ProdDetail_LabelCurrentStock" xml:space="preserve">
+    <value>Existencias actuales</value>
+  </data>
+  <data name="ProdDetail_HintMissingPrice" xml:space="preserve">
+    <value>Falta registrar un precio vigente en Registro precios.</value>
+  </data>
+  <data name="ProdDetail_HintMissingStock" xml:space="preserve">
+    <value>Falta registrar existencias para este producto.</value>
+  </data>
+  <data name="ProdDetail_HintMissingBoth" xml:space="preserve">
+    <value>Aún no hay precio ni existencias. Regístralos en Registro precios.</value>
+  </data>
+  <data name="ProdDetail_SectionDimensions" xml:space="preserve">
+    <value>Dimensiones y peso</value>
+  </data>
+  <data name="ProdDetail_LabelHeightCm" xml:space="preserve">
+    <value>Alto (cm)</value>
+  </data>
+  <data name="ProdDetail_LabelWidthCm" xml:space="preserve">
+    <value>Ancho (cm)</value>
+  </data>
+  <data name="ProdDetail_LabelDepthCm" xml:space="preserve">
+    <value>Profundidad (cm)</value>
+  </data>
+  <data name="ProdDetail_LabelWeightG" xml:space="preserve">
+    <value>Peso (g)</value>
+  </data>
+  <data name="ProdDetail_SectionDescription" xml:space="preserve">
+    <value>Descripción</value>
+  </data>
+  <data name="ProdDetail_BtnBack" xml:space="preserve">
+    <value>Volver</value>
+  </data>
+  <data name="ProdDetail_BtnEditProduct" xml:space="preserve">
+    <value>Modificar mueble</value>
+  </data>
+  <data name="UsersAdmin_CreateSubtitle" xml:space="preserve">
+    <value>Crea una cuenta y asigna el rol correspondiente.</value>
+  </data>
+  <data name="UsersAdmin_EditSubtitle" xml:space="preserve">
+    <value>Actualiza los datos de la cuenta y reasigna rol si es necesario.</value>
+  </data>
+  <data name="UsersAdmin_SelectRole" xml:space="preserve">
+    <value>Selecciona un rol</value>
+  </data>
+  <data name="UsersAdmin_LabelActive" xml:space="preserve">
+    <value>Activo *</value>
+  </data>
+  <data name="UsersAdmin_LabelRole" xml:space="preserve">
+    <value>Rol *</value>
+  </data>
+  <data name="UsersAdmin_LabelDocType" xml:space="preserve">
+    <value>Tipo de documento *</value>
+  </data>
+  <data name="UsersAdmin_LabelDocNo" xml:space="preserve">
+    <value>No. documento *</value>
+  </data>
+  <data name="UsersAdmin_LabelNit" xml:space="preserve">
+    <value>NIT</value>
+  </data>
+  <data name="UsersAdmin_LabelLogin" xml:space="preserve">
+    <value>Usuario (login) *</value>
+  </data>
+  <data name="UsersAdmin_LabelPassword" xml:space="preserve">
+    <value>Contraseña</value>
+  </data>
+  <data name="UsersAdmin_PasswordOptionalEdit" xml:space="preserve">
+    <value>(opcional en edición)</value>
+  </data>
+  <data name="UsersAdmin_LabelProfession" xml:space="preserve">
+    <value>Profesión</value>
+  </data>
+  <data name="UsersAdmin_LabelFirstName" xml:space="preserve">
+    <value>Primer nombre *</value>
+  </data>
+  <data name="UsersAdmin_LabelMiddleName" xml:space="preserve">
+    <value>Segundo nombre</value>
+  </data>
+  <data name="UsersAdmin_LabelLastName" xml:space="preserve">
+    <value>Primer apellido *</value>
+  </data>
+  <data name="UsersAdmin_LabelSecondLastName" xml:space="preserve">
+    <value>Segundo apellido</value>
+  </data>
+  <data name="UsersAdmin_LabelEmailShort" xml:space="preserve">
+    <value>Correo *</value>
+  </data>
+  <data name="UsersAdmin_LabelHomePhone" xml:space="preserve">
+    <value>Teléfono residencia *</value>
+  </data>
+  <data name="UsersAdmin_LabelMobilePhone" xml:space="preserve">
+    <value>Teléfono celular</value>
+  </data>
+  <data name="CatCreate_Subtitle" xml:space="preserve">
+    <value>Define el tipo (obligatorio) y un nombre descriptivo opcional para el combo de productos.</value>
+  </data>
+  <data name="CatCreate_PlaceholderTipoEj" xml:space="preserve">
+    <value>Ej.: SALA, Exterior</value>
+  </data>
+  <data name="Cat_PlaceholderOptional" xml:space="preserve">
+    <value>Opcional</value>
+  </data>
+  <data name="CatEdit_Subtitle" xml:space="preserve">
+    <value>Los productos existentes seguirán referenciando este ID de categoría.</value>
+  </data>
+  <data name="ProfCreate_Subtitle" xml:space="preserve">
+    <value>Este catálogo alimenta el selector de profesión en Clientes.</value>
+  </data>
+  <data name="ProfEdit_Subtitle" xml:space="preserve">
+    <value>Actualiza el catálogo que usa el selector de clientes.</value>
+  </data>
+  <data name="ProfForm_LabelNameStar" xml:space="preserve">
+    <value>Nombre *</value>
+  </data>
+  <data name="PriceEdit_PageTitle" xml:space="preserve">
+    <value>Editar precio</value>
+  </data>
+  <data name="CatEdit_PageTitle" xml:space="preserve">
+    <value>Editar categoría</value>
+  </data>
+  <data name="ProfEdit_PageTitle" xml:space="preserve">
+    <value>Editar profesión</value>
+  </data>
+  <data name="UsersAdmin_EditTitle" xml:space="preserve">
+    <value>Editar usuario</value>
+  </data>
+  <data name="ProfCreate_PageTitle" xml:space="preserve">
+    <value>Nueva profesión</value>
+  </data>
+  <data name="PriceCreate_Subtitle" xml:space="preserve">
+    <value>Registra vigencia y estado del precio sin ingresar códigos ambiguos.</value>
+  </data>
+  <data name="PriceEdit_Subtitle" xml:space="preserve">
+    <value>Actualiza vigencia y corrige valor/existencias del producto.</value>
+  </data>
+  <data name="Price_SelectProduct" xml:space="preserve">
+    <value>Selecciona un producto</value>
+  </data>
+  <data name="Price_DecimalHelp" xml:space="preserve">
+    <value>Solo dígitos y un punto decimal (por ejemplo 399.50).</value>
+  </data>
+  <data name="Price_StockIntegerHelp" xml:space="preserve">
+    <value>Cantidad en existencia (entero).</value>
+  </data>
+  <data name="Price_ActiveHelp" xml:space="preserve">
+    <value>Solo los precios activos bloquean traslapes y se usan para venta.</value>
+  </data>
+  <data name="Price_LabelProduct" xml:space="preserve">
+    <value>Producto</value>
+  </data>
+  <data name="Price_LabelStartShort" xml:space="preserve">
+    <value>Fecha inicio</value>
+  </data>
+  <data name="Price_LabelEndShort" xml:space="preserve">
+    <value>Fecha fin</value>
+  </data>
+  <data name="Price_LabelActive" xml:space="preserve">
+    <value>Activo</value>
+  </data>
+  <data name="PriceUpdate_PageTitle" xml:space="preserve">
+    <value>Actualizar precio y stock</value>
+  </data>
+  <data name="PriceUpdate_Heading" xml:space="preserve">
+    <value>Actualizar precio y existencias</value>
+  </data>
+  <data name="PriceUpdate_Subtitle" xml:space="preserve">
+    <value>Actualización tipo PDF: precio, stock y datos técnicos coherentes con el producto. Campos con * son obligatorios.</value>
+  </data>
+  <data name="PriceUpdate_SectionMain" xml:space="preserve">
+    <value>Datos principales</value>
+  </data>
+  <data name="PriceUpdate_SectionDescDims" xml:space="preserve">
+    <value>Descripción y dimensiones</value>
+  </data>
+  <data name="Price_LabelPriceStar" xml:space="preserve">
+    <value>Precio *</value>
+  </data>
+  <data name="Price_LabelStockStar" xml:space="preserve">
+    <value>Stock *</value>
+  </data>
+  <data name="Price_LabelDescription" xml:space="preserve">
+    <value>Descripción</value>
+  </data>
+  <data name="Price_LabelColor" xml:space="preserve">
+    <value>Color</value>
+  </data>
+  <data name="Report_MktActivity_MetaTotalEvents" xml:space="preserve">
+    <value>Eventos totales:</value>
+  </data>
+  <data name="Report_MktActivity_MetaActiveUsersSum" xml:space="preserve">
+    <value>Usuarios activos acumulados:</value>
+  </data>
+  <data name="Report_MktActivity_ColSource" xml:space="preserve">
+    <value>Fuente de actividad</value>
+  </data>
+  <data name="Report_MktActivity_ColEvents" xml:space="preserve">
+    <value>Eventos</value>
+  </data>
+  <data name="Report_MktActivity_ColActiveUsers" xml:space="preserve">
+    <value>Usuarios activos</value>
+  </data>
+  <data name="Report_MktActivity_ColSessions" xml:space="preserve">
+    <value>Sesiones activas</value>
+  </data>
+  <data name="Report_MktActivity_ColParticipation" xml:space="preserve">
+    <value>Tasa participación</value>
+  </data>
+  <data name="Report_MktActivity_ColAvgEventsUser" xml:space="preserve">
+    <value>Prom. eventos/usuario</value>
+  </data>
+  <data name="Report_MktActivity_ColLastEvent" xml:space="preserve">
+    <value>Último evento</value>
+  </data>
+  <data name="Report_MktRetention_MetaInstallBase" xml:space="preserve">
+    <value>Usuarios instalación (base):</value>
+  </data>
+  <data name="Report_MktRetention_MetaMetricLabel" xml:space="preserve">
+    <value>Métrica:</value>
+  </data>
+  <data name="Report_MktRetention_MetricDesc" xml:space="preserve">
+    <value>Retención D1, D2, D3 y D10</value>
+  </data>
+  <data name="Report_MktRetention_ColMediaSource" xml:space="preserve">
+    <value>Fuente de medios</value>
+  </data>
+  <data name="Report_MktRetention_ColInstallDay" xml:space="preserve">
+    <value>Día de instalación</value>
+  </data>
+  <data name="Report_MktRetention_ColDay1" xml:space="preserve">
+    <value>Día 1</value>
+  </data>
+  <data name="Report_MktRetention_ColDay2" xml:space="preserve">
+    <value>Día 2</value>
+  </data>
+  <data name="Report_MktRetention_ColDay3" xml:space="preserve">
+    <value>Día 3</value>
+  </data>
+  <data name="Report_MktRetention_ColDay10" xml:space="preserve">
+    <value>Día 10</value>
+  </data>
+  <data name="Report_MktCohort_MetaMetricLabel" xml:space="preserve">
+    <value>Métrica:</value>
+  </data>
+  <data name="Report_MktCohort_MetricDesc" xml:space="preserve">
+    <value>Revenue acumulado por cohorte en D0/D1/D3/D7/D15/D30</value>
+  </data>
+  <data name="Report_MktCohort_ColMediaSource" xml:space="preserve">
+    <value>Media Source</value>
+  </data>
+  <data name="Report_MktCohort_ColCohortUsers" xml:space="preserve">
+    <value>Usuarios cohorte</value>
+  </data>
+  <data name="Report_MktCohort_ColRevD0" xml:space="preserve">
+    <value>Revenue D0</value>
+  </data>
+  <data name="Report_MktCohort_ColRevD1" xml:space="preserve">
+    <value>Revenue D1</value>
+  </data>
+  <data name="Report_MktCohort_ColRevD3" xml:space="preserve">
+    <value>Revenue D3</value>
+  </data>
+  <data name="Report_MktCohort_ColRevD7" xml:space="preserve">
+    <value>Revenue D7</value>
+  </data>
+  <data name="Report_MktCohort_ColRevD15" xml:space="preserve">
+    <value>Revenue D15</value>
+  </data>
+  <data name="Report_MktCohort_ColRevD30" xml:space="preserve">
+    <value>Revenue D30</value>
+  </data>
+  <data name="Report_MktRemarketing_IntroA" xml:space="preserve">
+    <value>Remarketing (retargeting): herramienta para volver a activar usuarios que ya interactuaron con la marca; suele tener menor costo que la captación de usuarios nuevos. Las </value>
+  </data>
+  <data name="Report_MktRemarketing_IntroB" xml:space="preserve">
+    <value> indican métricas por encima del promedio del propio reporte; </value>
+  </data>
+  <data name="Report_MktRemarketing_IntroC" xml:space="preserve">
+    <value> por debajo.</value>
+  </data>
+  <data name="Report_MktRemarketing_MetaConvTotal" xml:space="preserve">
+    <value>Conversiones (total):</value>
+  </data>
+  <data name="Report_MktRemarketing_MetaRevenueTotal" xml:space="preserve">
+    <value>Ingreso total:</value>
+  </data>
+  <data name="Report_MktRemarketing_MetaAvgConv" xml:space="preserve">
+    <value>Promedio tasa conversión (por fuente):</value>
+  </data>
+  <data name="Report_MktRemarketing_MetaAvgArpu" xml:space="preserve">
+    <value>Promedio ARPU (por fuente):</value>
+  </data>
+  <data name="Report_MktRemarketing_ColSourceEvent" xml:space="preserve">
+    <value>Fuente (tipo de evento)</value>
+  </data>
+  <data name="Report_MktRemarketing_ColImpressions" xml:space="preserve">
+    <value>Impresiones</value>
+  </data>
+  <data name="Report_MktRemarketing_ColClicks" xml:space="preserve">
+    <value>Clics</value>
+  </data>
+  <data name="Report_MktRemarketing_ColConversionsHdr" xml:space="preserve">
+    <value>Conversiones</value>
+  </data>
+  <data name="Report_MktRemarketing_ColConvTotal" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="Report_MktRemarketing_ColConvClickThrough" xml:space="preserve">
+    <value>Click-through</value>
+  </data>
+  <data name="Report_MktRemarketing_ColConvViewThrough" xml:space="preserve">
+    <value>View-through</value>
+  </data>
+  <data name="Report_MktRemarketing_ColConvRate" xml:space="preserve">
+    <value>Tasa conv.</value>
+  </data>
+  <data name="Report_MktRemarketing_ColCost" xml:space="preserve">
+    <value>Costo</value>
+  </data>
+  <data name="Report_MktRemarketing_ColRevenue" xml:space="preserve">
+    <value>Ingreso</value>
+  </data>
+  <data name="Report_MktRemarketing_ColRoi" xml:space="preserve">
+    <value>ROI</value>
+  </data>
+  <data name="Report_MktRemarketing_ColArpu" xml:space="preserve">
+    <value>ARPU</value>
+  </data>
+  <data name="Report_MktRemarketing_ColEcpi" xml:space="preserve">
+    <value>eCPI</value>
+  </data>
+  <data name="Report_MktRemarketing_FooterNote" xml:space="preserve">
+    <value>Costo, ROI y eCPI aparecen como N/D si no hay datos de inversión publicitaria en el sistema. La atribución de conversiones usa usuarios con eventos por tipo de fuente en el período.</value>
+  </data>
+</root>

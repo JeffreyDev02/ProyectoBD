@@ -1,10 +1,10 @@
 ﻿@Code
-    ViewData("Title") = "About"
+    ViewData("Title") = UiStrings.Text("About_PageTitle")
 End Code
 
 <main aria-labelledby="title">
-    <h2 id="title">@ViewData("Title").</h2>
-    <h3>@ViewData("Message")</h3>
+    <h2 id="title">@UiStrings.Text("About_PageTitle")</h2>
+    <h3>@UiStrings.Text("About_Message")</h3>
 
-    <p>Use this area to provide additional information.</p>
+    <p>@UiStrings.Text("About_Body")</p>
 </main>
